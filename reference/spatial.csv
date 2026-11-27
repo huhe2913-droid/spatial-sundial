@@ -1,0 +1,6 @@
+model_id,Model,seed,N,RMSE,MAE,MAPE_percent,R2,zero_targets,provenance,RMSE_improvement_percent
+sundial,Sundial,42,50367,22.18344820536482,15.63075634780288,51.581860143209845,0.44800233444355475,0,saved predictions; see experiment.json for origin,0.0
+sundial_idw,Sundial-IDW（全邻站）,42,50367,23.1374426585178,16.22262031915992,51.51417581167189,0.3995043800510827,0,saved predictions; see experiment.json for origin,-4.30047864660764
+sundial_kriging,Sundial-Kriging（最近10邻站）,42,50367,22.48461927821601,15.779028564514624,50.92205603813832,0.4329123235708674,0,saved predictions; see experiment.json for origin,-1.3576386775539935
+fixed_no_gate,spatial-sundial（固定图，无门控）,42,50367,22.004786198499314,15.334154210976866,48.86085828577154,0.4568579344152566,0,saved predictions; see experiment.json for origin,0.8053842901767512
+spatial_sundial,spatial-sundial（可学习混合图，无门控主模型）,42,50367,21.566902897230346,15.05653518293372,48.16420674628931,0.4782593210403382,0,saved predictions; see experiment.json for origin,2.7793033004912573

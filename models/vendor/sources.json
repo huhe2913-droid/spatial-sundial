@@ -1,0 +1,59 @@
+[
+  {
+    "module": "gptst",
+    "repository": "https://github.com/HKUDS/GPT-ST.git",
+    "commit": "b50c64d347ab9d565189523bf621ecb4e4a1ab8c",
+    "files": [
+      "model/Pretrain_model/GPTST.py",
+      "model/STGCN/stgcn.py"
+    ]
+  },
+  {
+    "module": "autoformer",
+    "repository": "https://github.com/thuml/Autoformer.git",
+    "commit": "51c7d416ae120b805fd5beef2f4ccf7de496a6ff",
+    "files": [
+      "models/Autoformer.py",
+      "layers/Embed.py",
+      "layers/AutoCorrelation.py",
+      "layers/Autoformer_EncDec.py"
+    ]
+  },
+  {
+    "module": "step",
+    "repository": "https://github.com/GestaltCogTeam/STEP.git",
+    "commit": "566e2738da2d83f055718d8edb609ad8dc325204",
+    "files": [
+      "step/step_arch/__init__.py",
+      "step/step_arch/discrete_graph_learning.py",
+      "step/step_arch/step.py",
+      "step/step_arch/similarity.py",
+      "step/step_arch/tsformer/patch.py",
+      "step/step_arch/tsformer/mask.py",
+      "step/step_arch/tsformer/__init__.py",
+      "step/step_arch/tsformer/tsformer.py",
+      "step/step_arch/tsformer/transformer_layers.py",
+      "step/step_arch/tsformer/positional_encoding.py",
+      "step/step_arch/graphwavenet/__init__.py",
+      "step/step_arch/graphwavenet/model.py"
+    ]
+  },
+  {
+    "module": "diffstg",
+    "repository": "https://github.com/wenhaomin/DiffSTG.git",
+    "commit": "ed2c523022a2490ddb9b78aab641eac53b0274d3",
+    "files": [
+      "algorithm/diffstg/model.py",
+      "algorithm/diffstg/ugnet.py",
+      "algorithm/diffstg/graph_algo.py"
+    ]
+  },
+  {
+    "module": "gman_reference",
+    "repository": "https://github.com/zhengchuanpan/GMAN.git",
+    "commit": "45ed232f4ee6a7ee9dd248d07f4952b697ecf320",
+    "files": [
+      "METR/model.py"
+    ]
+  }
+]

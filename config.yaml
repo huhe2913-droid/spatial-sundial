@@ -1,0 +1,25 @@
+# 相对路径均以仓库根目录为基准，可改为服务器上的绝对路径。
+data_dir: data/daily_data
+locations: data/location.xlsx
+model_dir: results/pretrained/sundial-base-128m
+output_dir: results/current14_ungated_run
+seed: 42
+threads: 4
+lookback: 100
+horizon: 3
+train_ratio: 0.70
+validation_ratio: 0.15
+epochs: 30
+batch_size: 32
+residual_batch_size: 4
+learning_rate: 0.001
+residual_learning_rate: 0.0003
+weight_decay: 0.0001
+patience: 8
+feature_batch_size: 128
+
+# 新接入模型按预测起点组成图批量；每个起点包含全部站点。
+graph_batch_size: 4
+pretrain_epochs: 30
+diffusion_sample_steps: 20
+diffusion_test_samples: 8
